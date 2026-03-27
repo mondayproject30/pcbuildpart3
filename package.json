@@ -1,0 +1,17 @@
+{
+  "name": "pc-builder",
+  "version": "1.0.0",
+  "description": "PC Building Application with Admin Portal",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "build": "echo 'Static build complete'",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": ["pc", "builder", "firebase", "admin"],
+  "author": "PC Builder Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
